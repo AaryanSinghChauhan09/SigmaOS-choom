@@ -1,0 +1,17 @@
+[component]
+name = "choom"
+tier = 1
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Display and adjust OOM-killer score: /proc oom_score/oom_score_adj read+write, -p/-n, exec mode with 126/127 errno mapping (util-linux choom port)"
+upstream = ["util-linux"]
+
+[contract]
+provides = ["choom", "sigmaos-choom", "oom-score"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "16 tests green; differential vs util-linux 2.41.3 choom byte-identical stdout/stderr/rc across 40 invocations"
+next_milestone = "none — flag-complete port"
