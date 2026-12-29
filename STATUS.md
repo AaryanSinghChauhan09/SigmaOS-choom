@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-choom
+# STATUS — SigmaOS-choom
 
 ## Maturity
 

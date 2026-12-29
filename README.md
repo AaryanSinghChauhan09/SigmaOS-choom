@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-choom
+# SigmaOS-choom
 
 `choom` displays and adjusts the OOM-killer score of a process — a
 faithful port of util-linux `choom(1)` (2.41 semantics).
