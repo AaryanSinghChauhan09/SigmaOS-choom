@@ -1,4 +1,4 @@
-# AGENTS.md — choom
+# AGENTS.md — SigmaOS-choom
 
 ## Build & Test
 
