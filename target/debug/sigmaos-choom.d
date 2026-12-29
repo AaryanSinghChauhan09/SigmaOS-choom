@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-choom/target/debug/sigmaos-choom: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-choom/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-choom/src/main.rs
