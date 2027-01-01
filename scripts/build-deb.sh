@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: choom — display and adjust OOM-killer score (util-linux port)
- SigmaOS component: choom — display and adjust OOM-killer score (util-linux port)
+ SigmaOS component: SigmaOS component: choom — display and adjust OOM-killer score (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
