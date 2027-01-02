@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [choom_Wiki](choom_Wiki.md) — SigmaOS-choom Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-choom — Development Plan
 
 ## Fleet
 
